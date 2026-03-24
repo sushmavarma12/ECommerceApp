@@ -1,0 +1,12 @@
+<div class="section">
+<h1> Register</h1>
+<form (ngSubmit)="register()">
+    <label>Name: </label>
+    <input type="text"[(ngModel)]="user.name" name="name" required/>
+    <label>Email: </label>
+    <input type="email" [(ngModel)]="user.email" name="email" required>
+    <label>Password: </label>
+    <input type="password"[(ngModel)]="user.passwordHash" name="Password" required/>
+    <button type="submit">Register</button>
+</form>
+</div>

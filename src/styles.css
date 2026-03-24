@@ -1,1 +1,35 @@
 /* You can add global styles to this file, and also import other style files */
+body{
+    font-family:'Segoe UI',sans-serif;
+    background-color:#ffffff;
+    margin: 0;
+    padding: 0;
+}
+h1{
+    color:rgb(223, 154, 94);
+    text-align: center;
+    margin-bottom: 12px;
+}
+h2{
+    color:rgb(223, 154, 94);
+    text-align: center;
+    margin-bottom: 12px;
+}
+.section
+{
+background-color:lightblue;
+border-radius: 12px;
+padding: 16px;
+margin: 16px;
+text-align: center;
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+button
+{
+background-color: plum;
+color: white;
+border: none;
+padding: 8px 12px;
+border-radius: 6px;
+cursor: pointer;
+}
